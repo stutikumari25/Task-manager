@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager App</title>
+    <link rel="stylesheet" href="ss.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        <h2>Register / Login</h2>
+
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+
+        <button class="btn primary">Login / Register</button>
+    </div>
+
+    <div class="task-app">
+
+        <div class="top-bar">
+            <h2>Task Manager</h2>
+            <button class="btn logout">Logout</button>
+        </div>
+
+        <div class="task-sections">
+
+            <div class="task-section pending">
+                <h3>Pending Tasks</h3>
+
+                <div class="task">
+                    <p class="task-number">#1</p>
+                    <h4>Learn HTML</h4>
+                    <p>Understand basic tags and structure</p>
+
+                    <div class="task-buttons">
+                        <button class="btn edit">Edit</button>
+                        <button class="btn complete">Completed</button>
+                        <button class="btn delete">Delete</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="task-section completed">
+                <h3>Completed Tasks</h3>
+
+                <div class="task">
+                    <p class="task-number">#2</p>
+                    <h4>Install VS Code</h4>
+                    <p>Setup coding environment</p>
+
+                    <!-- <div class="task-buttons"> -->
+                        <button class="btn edit">Edit</button>
+                        <button class="btn delete">Delete</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="add-task-btn">+ Add Task</button>
+
+        <!-- <div class="modal"> -->
+            <!-- <div class="modal-content"> -->
+                <!-- <h3>Add New Task</h3> -->
+
+                <!-- <input type="text" placeholder="Title"> -->
+                <!-- <textarea placeholder="Description"></textarea> -->
+
+                <!-- <div class="modal-buttons"> -->
+                    <!-- <button class="btn primary">Save</button> -->
+                    <!-- <button class="btn cancel">Cancel</button> -->
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>    
